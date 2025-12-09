@@ -1,4 +1,4 @@
-package com.example.examplemod;
+package com.kreidev.createtemplatemod;
 
 
 import net.neoforged.bus.api.IEventBus;

@@ -1,6 +1,6 @@
-package com.example.examplemod.platform;
+package com.kreidev.createtemplatemod.platform;
 
-import com.example.examplemod.platform.services.IPlatformHelper;
+import com.kreidev.createtemplatemod.platform.services.IPlatformHelper;
 import net.neoforged.fml.ModList;
 import net.neoforged.fml.loading.FMLLoader;
 
